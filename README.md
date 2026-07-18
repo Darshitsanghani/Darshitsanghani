@@ -1,102 +1,107 @@
-<h1 align="center">Hi 👋, I'm Darshit Sanghani</h1>
-<h3 align="center">💻 IT Student | 🤖 AI & Machine Learning Enthusiast</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Poppins&size=24&duration=3500&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=IT+Student;AI+%26+Machine+Learning+Learner;Python+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies" alt="Typing SVG" />
-</p>
+# Hi 👋, I'm Bhargav Patel
+
+### 🎓 Information Technology Student | 🤖 AI Enthusiast
+
+Passionate about building intelligent software, exploring AI technologies, and developing practical solutions for real-world problems.
+
+
+
+</div>
 
 ---
 
 ## 🚀 About Me
 
-🎓 IT Student passionate about technology and innovation.
-
-🤖 Currently learning **Artificial Intelligence & Machine Learning**
-
-💻 Interested in:
-- Machine Learning
-- Computer Vision
-- Python Development
-- Open Source
-
-⚡ Goal:
-> Build AI products that solve real-world problems.
+- 🤖 Learning **Artificial Intelligence**, **Machine Learning**, and **Generative AI**
+- 💻 Building **Full Stack Web Applications** with React, Node.js, Laravel & MySQL
+- 📚 Continuously improving my problem-solving and software engineering skills
+- 🌱 Exploring AI automation, intelligent systems, and modern web technologies
 
 ---
 
-## 🛠 Tech Stack
+## 🛠️ Tech Stack
 
 ### Languages
-
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,c,javascript,html,css" />
+<img src="https://skillicons.dev/icons?i=python,js,php,c,cpp" />
 </p>
 
-### Frameworks & Libraries
-
+### Frontend
 <p>
-<img src="https://skillicons.dev/icons?i=react,nodejs" />
+<img src="https://skillicons.dev/icons?i=html,css,bootstrap,react" />
+</p>
+
+### Backend
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,laravel" />
 </p>
 
 ### Database
-
 <p>
 <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
 </p>
 
-### Tools
-
+### AI & Data Science
 <p>
-<img src="https://skillicons.dev/icons?i=github,vscode,linux" />
+<img src="https://skillicons.dev/icons?i=python" />
 </p>
 
----
-
-## 🌟 Current Focus
-
-```text
-📚 Learning Artificial Intelligence
-🚀 Building AI Projects
-```
+### Tools
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
+</p>
 
 ---
 
 ## 📌 Featured Projects
 
-⭐
-⭐
-⭐
+### 🤖 AI Manufacturing Tracker *(In Progress)*
+An AI-powered manufacturing management platform that monitors production, inventory, machine performance, and analytics to improve operational efficiency.
 
-## 🤝 Connect With Me
+**Tech Stack:** React • Node.js • AI • MySQL
 
-<p align="center">
+---
 
-<a href="https://github.com/Darshitsanghani">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
+### 🏭 Manufacturing Billing System
+A complete billing and inventory solution for manufacturing businesses featuring invoice generation, expense tracking, GST support, customer management, and reporting.
+
+**Tech Stack:** Laravel • MySQL • Bootstrap
+
+---
+
+### 🏠 Hostel Management System
+A web application for managing hostel operations including student registration, room allocation, fee management, and administrative records.
+
+**Tech Stack:** PHP • MySQL • HTML • CSS • JavaScript
+
+---
+
+## 📚 Currently Learning
+
+- 🤖 Artificial Intelligence
+- 🧠 Machine Learning
+- ⚡ Generative AI
+- 🔥 AI Agents
+- ☁️ Cloud Computing
+
+---
+
+## 📫 Connect With Me
+
+<p>
+<a href="https://www.linkedin.com/in/bhargav-patel-825226371">
+<img src="https://skillicons.dev/icons?i=linkedin" />
 </a>
-
-<a href="YOUR_LINKEDIN_LINK">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
+&nbsp;&nbsp;
+<a href="https://github.com/bhargavpatel-54">
+<img src="https://skillicons.dev/icons?i=github" />
 </a>
-
-<a href="YOUR_PORTFOLIO_LINK">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
-</a>
-
 </p>
 
----
+<div align="center">
 
-## 💡 Quote
+> **"Learning today. Building intelligent solutions for tomorrow."** 🚀
 
-> *"The best way to predict the future is to build it."* 🚀
-
----
-
-<p align="center">
-
-<img src="https://komarev.com/ghpvc/?username=Darshitsanghani&label=Profile%20Views&color=0e75b6&style=flat"/>
-
-⭐ **Thanks for visiting my profile!**
-
-</p>0
+</div>
