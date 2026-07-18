@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi 👋, I'm Bhargav Patel
+# Hi 👋, I'm Darshit Sanghani
 
 ### 🎓 Information Technology Student | 🤖 AI Enthusiast
 
